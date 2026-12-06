@@ -1,0 +1,17 @@
+Óptimo 10 puntos (fuerza bruta): 97.64 km
+Almacén → José Leonardo Ortiz → Pomalca → Picsi → Lambayeque → San José → Pimentel → Santa Rosa → Monsefú → Reque → La Victoria → Almacén
+
+AG 10 puntos: 97.64 km, 235 generaciones, 0.1282 s
+Almacén → La Victoria → Reque → Monsefú → Santa Rosa → Pimentel → San José → Lambayeque → Picsi → Pomalca → José Leonardo Ortiz → Almacén
+Cromosoma: [2, 7, 6, 8, 3, 10, 4, 9, 5, 1]
+
+Vecino más cercano 10 puntos: 102.86 km
+Almacén → La Victoria → José Leonardo Ortiz → Pomalca → Picsi → Lambayeque → San José → Pimentel → Santa Rosa → Monsefú → Reque → Almacén
+
+A* 10 puntos: 97.64 km, 57 estados, 0.0014 s
+
+Óptimo 25 puntos (A*): 337.76 km
+Almacén → La Victoria → Pomalca → Tumán → Pátapo → Pucalá → Chongoyape → Cayaltí → Zaña → Lagunas (Mocupe) → Reque → Puerto Eten → Ciudad Eten → Monsefú → Santa Rosa → Pimentel → San José → Lambayeque → Mórrope → Túcume → Mochumí → Ferreñafe → Pueblo Nuevo → Mesones Muro → Picsi → José Leonardo Ortiz → Almacén
+
+Mejor AG 25 puntos: 337.76 km
+Almacén → La Victoria → Pomalca → Tumán → Pátapo → Pucalá → Chongoyape → Cayaltí → Zaña → Lagunas (Mocupe) → Reque → Puerto Eten → Ciudad Eten → Monsefú → Santa Rosa → Pimentel → San José → Lambayeque → Mórrope → Túcume → Mochumí → Ferreñafe → Pueblo Nuevo → Mesones Muro → Picsi → José Leonardo Ortiz → Almacén

@@ -1,0 +1,5 @@
+escenario,n_puntos,optimo_km,AG_mejor_km,AG_prom_km,AG_exito_%,AG_tiempo_prom_s,VMC_km,VMC_tiempo_s,Astar_km,Astar_tiempo_s,Astar_estados,FB_rutas,FB_tiempo_s
+10 distritos,10,97.64,97.64,97.64,100.0,0.1208,102.86,1e-05,97.64,0.001,57,1.81e+06,0.85
+15 distritos,15,177.52,177.52,177.52,100.0,0.1381,201.95,3e-05,177.52,0.074,2566,6.54e+11,estimado 3.06e+05
+25 distritos,25,337.76,337.76,341.01,60.0,0.2614,381.34,6e-05,337.76,112.117,1165188,7.76e+24,estimado 3.63e+18
+50 bodegas urbanas,50,no hallado,48.17,50.17,—,0.6397,58.25,0.00016,no terminó,300.001,245930,1.52e+64,estimado 7.12e+57

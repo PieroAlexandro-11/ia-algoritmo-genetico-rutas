@@ -1,0 +1,6 @@
+combinacion,tam_poblacion,prob_cruce,prob_mutacion,tam_torneo,limite_estancamiento,max_generaciones,dist_prom_km,desv_km,exito_%,generaciones_prom,tiempo_prom_s
+A,150,0.9,0.8,3,200,500,351.47,8.49,0.0,493.7,0.456
+B,150,0.9,0.8,5,200,1000,341.68,4.12,46.7,392.1,0.389
+C,150,0.9,0.6,5,200,1000,341.96,4.13,43.3,321.3,0.31
+D,150,0.7,0.8,5,200,1000,341.0,4.48,60.0,386.7,0.368
+E (final),100,0.9,0.8,5,200,1000,341.01,4.53,60.0,398.6,0.266

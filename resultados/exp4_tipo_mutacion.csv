@@ -1,0 +1,3 @@
+Tipo de mutación,fitness_prom,dist_prom_km,desv_km,mejor_km,peor_km,brecha_prom_%,exito_%,generaciones_prom,tiempo_prom_s
+swap,0.002641,380.07,23.85,337.76,451.36,12.53,3.3,124.4,0.0733
+inversion,0.002873,348.36,9.67,337.76,373.85,3.14,20.0,133.2,0.0809
